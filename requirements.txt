@@ -1,0 +1,7 @@
+Flask
+Flask-Cors
+psycopg2-binary
+Werkzeug
+PyJWT
+python-dotenv
+gunicorn
